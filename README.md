@@ -1,3 +1,5 @@
+<img width="977" height="396" alt="Screenshot 2026-04-10 170420" src="https://github.com/user-attachments/assets/df2cd2c4-6d40-4dad-865e-f12a2e133be6" />
+<img width="1240" height="852" alt="Screenshot 2026-04-10 170410" src="https://github.com/user-attachments/assets/5bd96ee7-204e-4dd8-965e-b8faa19ab399" />
 [README_ESP32S3.md](https://github.com/user-attachments/files/26636426/README_ESP32S3.md)
 # ESP32-S3 Custom Development Board — WAD ALJABAL
 
